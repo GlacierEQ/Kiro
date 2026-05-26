@@ -3,8 +3,9 @@
   
   # Kiro
   
-  Kiro is an agentic IDE that helps you go from prototype to production with spec-driven development, agent hooks, and natural language coding assistance. Build faster with AI-powered features that understand your entire codebase, turn prompts into structured specs, and automate repetitive tasks.
-  
+  Kiro is an agentic IDE and command-line interface that helps you go from prototype to production with spec-driven development, agent hooks,powers, and natural language coding assistance. Build faster with AI-powered features that understand your entire codebase, turn prompts into structured specs, and automate repetitive tasks.
+
+  [<img alt="Discord link" src="https://img.shields.io/discord/1374034175430230016?style=flat&logo=discord&logoColor=white&label=discord&color=%239046ff" />](https://discord.gg/kirodotdev)
 </div>
 
 ## Core Capabilities
@@ -14,19 +15,31 @@
 - **Agentic Chat** - Build features through natural conversation with Kiro that understands your project context
 - **Steering** - Guide Kiro's behavior with custom rules and project-specific context through markdown files
 - **MCP Servers** - Connect external tools and data sources through the Model Context Protocol
+- **Powers** -  Specialized context and tools for Kiro agents on-demand. Extend agent capabilities with domain-specific knowledge and custom integrations
 - **Privacy First** - Keep your code secure with enterprise-grade security and privacy
 
-## Platform Support
+## Available Interfaces
 
-Kiro is available as a standalone desktop application for:
-- **macOS**
-- **Windows** 
-- **Linux**
+Kiro is available as both a desktop application and command-line tool:
+
+### Kiro IDE (Desktop Application)
+The standalone desktop application is available for:
+- macOS
+- Windows
+- Linux
+
+### Kiro CLI
+Command-line interface for integrating Kiro into your development workflows and automation scripts.
+
+For detailed information on both interfaces, visit [kiro.dev](https://kiro.dev)
 
 ## Getting Started
 
 ### Download & Install
-Download the Kiro desktop application directly from our website -  **[kiro.dev](https://kiro.dev)**
+
+**IDE:** Download the Kiro desktop application directly from [kiro.dev](https://kiro.dev)
+
+**CLI:** Instructions for installing the Kiro CLI are available in our [documentation](https://kiro.dev/cli)
 
 ### First Project
 
@@ -44,15 +57,11 @@ Import your VS Code setup including extensions and settings during the initial s
 
 ## Documentation
 
-**[📚 View Documentation →](https://docs.kiro.dev)**
+**[📚 View Documentation →](https://kiro.dev/docs/)**
 
-- **[Getting Started](https://docs.kiro.dev/getting-started)** - Installation and first project setup
-- **[Chat](https://docs.kiro.dev/chat)** - Contextual conversations and code generation
-- **[Specs](https://docs.kiro.dev/specs)** - Structured feature development
-- **[Hooks](https://docs.kiro.dev/hooks)** - Workflow automation with intelligent triggers
-- **[Steering](https://docs.kiro.dev/steering)** - Project-specific AI guidance
-- **[MCP](https://docs.kiro.dev/mcp)** - External tool and service connections
-- **[Troubleshooting](https://docs.kiro.dev/reference/troubleshooting)** - Troubleshooting and privacy information
+- [Getting Started](https://kiro.dev/docs/getting-started) - Installation and first project setup for IDE and CLI
+- [IDE Guide](https://kiro.dev/docs/) - Desktop application features and workflows
+- [CLI Guide](https://kiro.dev/docs/cli) - Command-line interface usage and automation
 
 ## Issue Reporting
 We welcome feedback and issue reports to help improve Kiro. Please use this repository to:
@@ -65,7 +74,7 @@ We welcome feedback and issue reports to help improve Kiro. Please use this repo
 For additional support beyond issue reporting:
 - Join our community [discord server](https://discord.gg/kirodotdev) for quick help and discussions with other developers
 - For billing-related questions, please contact our support team through [AWS Billing Support](https://support.aws.amazon.com/#/contacts/kiro).
-- If you are an existing AWS customer with a paid support plan, for technical issues or general assistance, reach out via [AWS Support](https://support.console.aws.amazon.com/support/home#/).
+- If you are an existing AWS customer with a [paid support plan](https://aws.amazon.com/premiumsupport/plans/), for technical issues or general assistance, reach out via [AWS Support](https://support.console.aws.amazon.com/support/home#/).
 
 ## Security
 If you discover a potential security issue in this project we ask that you notify AWS/Amazon Security via our [vulnerability reporting page](http://aws.amazon.com/security/vulnerability-reporting/). Please do **not** create a public github issue.
@@ -77,4 +86,4 @@ opensource-codeofconduct@amazon.com with any additional questions or comments.
 
 
 ---
-©2025 Amazon.com, Inc. or its affiliates (collectively, "Amazon"). All Rights Reserved.
+©2026 Amazon.com, Inc. or its affiliates (collectively, "Amazon"). All Rights Reserved.
